@@ -98,6 +98,7 @@
 <h3>🎬 <a href="https://www.douban.com/people/219317116/" target="_blank">Recent Douban Activity</a></h3>
 
 <!-- douban starts -->
+* <a href='https://movie.douban.com/subject/1291545/' target='_blank'>看过大鱼</a> - 2026-12-27 02:53:47
 * <a href='https://movie.douban.com/subject/6123978/' target='_blank'>看过庸才</a> - 2026-12-22 13:12:37
 * <a href='https://movie.douban.com/subject/2144242/' target='_blank'>看过科洛弗档案</a> - 2026-12-20 08:05:54
 * <a href='https://movie.douban.com/subject/2135981/' target='_blank'>看过画皮</a> - 2026-12-14 11:50:34
@@ -107,7 +108,6 @@
 * <a href='https://movie.douban.com/subject/4268598/' target='_blank'>看过告白</a> - 2026-11-13 11:39:38
 * <a href='https://movie.douban.com/subject/37210712/' target='_blank'>看过末路兼职</a> - 2026-11-08 00:36:25
 * <a href='https://movie.douban.com/subject/4707230/' target='_blank'>看过恋爱通告</a> - 2026-10-28 22:01:27
-* <a href='https://movie.douban.com/subject/2124724/' target='_blank'>看过不能说的秘密</a> - 2026-10-28 12:53:33
 <!-- douban ends -->
 
 </td>
